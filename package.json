@@ -1,0 +1,25 @@
+{
+  "name": "cse31-mt2-fsd",
+  "version": "1.0.0",
+  "description": "MT2-PTACTICAL",
+  "main": "solution.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShubhamSaini-0821/CSE31-MT2-FSD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ShubhamSaini-0821/CSE31-MT2-FSD/issues"
+  },
+  "homepage": "https://github.com/ShubhamSaini-0821/CSE31-MT2-FSD#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
